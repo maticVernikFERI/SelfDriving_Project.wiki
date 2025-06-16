@@ -1,3 +1,5 @@
+# Kazalo
+
 [Projektne specifikacije](https://github.com/maticVernikFERI/SelfDriving_Project/wiki/Projektne-specifikacije)
 
 [Navodila za namestitev](https://github.com/maticVernikFERI/SelfDriving_Project/wiki/Navodila-za-namestitev)
