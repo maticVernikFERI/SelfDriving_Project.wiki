@@ -1,8 +1,8 @@
 # AI Racer
 
-Člani:
+## Člani:
 - Ivana Andrjik
 - Matic Vernik
 
-Mentor: 
+## Mentor: 
 - Aleš Holobar
