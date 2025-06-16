@@ -1,0 +1,1 @@
+[Dokumentacija izvedenih lastnosti](https://github.com/maticVernikFERI/SelfDriving_Project/wiki/Dokumentacija-izvedenih-lastnosti)
