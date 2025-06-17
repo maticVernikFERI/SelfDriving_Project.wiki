@@ -46,9 +46,6 @@ ROS 2 komunikacija: ROS 2 vozlišča in sporočila za izmenjavo podatkov med kom
 ![fasttruck-51-brez-krtack-110-rtr-df-3194](https://github.com/user-attachments/assets/350e8806-94aa-424e-bf6d-c2afbc67c6c6)
 
 ### Programsk aoprema
-- Ubuntu 24.2 server
+- Ubuntu 24.10 server
 - ROS 2 Jazzy
 - Python 3
-- depthai
-- numpy
-- opencv
