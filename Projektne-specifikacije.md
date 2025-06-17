@@ -36,8 +36,12 @@ ROS 2 komunikacija: ROS 2 vozlišča in sporočila za izmenjavo podatkov med kom
 ## Sistemske zahteve
 ### Strojna oprema
 - Raspberry Pi 4 (min. 4GB RAM), 
+![image](https://github.com/user-attachments/assets/8f34a231-09a7-4a43-a360-4eecafd279fe)
 - OAK-D kamera
+![image](https://github.com/user-attachments/assets/8663f346-c2ca-404b-902a-4e5d169de870)
 - Avtomobilček na daljinsko vodenje
+![fasttruck-51-brez-krtack-110-rtr-df-3194](https://github.com/user-attachments/assets/350e8806-94aa-424e-bf6d-c2afbc67c6c6)
+
 ### Programsk aoprema
 - Ubuntu 24.2 server
 - ROS 2 Jazzy
