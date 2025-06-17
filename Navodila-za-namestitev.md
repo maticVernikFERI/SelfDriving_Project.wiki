@@ -1,5 +1,9 @@
 # Namestitev OS na Raspberry Pi 
 Na SD kartico ali USB ključek z orodjem Raspberry Pi Imager namestite Ubuntu 24.10 Server operacijski sistem. Pri inštalaciji je treba paziti da se aktivira možnost za SSH povezavo, da se lahko na Raspberry poveže brezžično. preko računalnika.
+![Screenshot 2025-06-17 171047](https://github.com/user-attachments/assets/6329df3e-9b1b-4d0b-8416-e584f0977db8)
+![Screenshot 2025-06-17 171124](https://github.com/user-attachments/assets/1371e7be-f13e-495c-bd1c-5d6065fc5e7a)
+![Screenshot 2025-06-17 171148](https://github.com/user-attachments/assets/ad1eec43-b31b-4af3-b270-0c844c8814e1)
+![Screenshot 2025-06-17 171203](https://github.com/user-attachments/assets/0fa025e4-6571-4898-b597-90ccbc4baeda)
 
 # Namestitev programske opreme
 ## ROS 2 Jazzy
