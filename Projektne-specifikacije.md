@@ -36,7 +36,7 @@ ROS 2 komunikacija: ROS 2 vozlišča in sporočila za izmenjavo podatkov med kom
 ## Sistemske zahteve
 ### Strojna oprema
 - Raspberry Pi 4 (min. 4GB RAM), 
-![image](https://github.com/user-attachments/assets/8f34a231-09a7-4a43-a360-4eecafd279fe)
+![image](https://github.com/user-attachments/assets/8f34a231-09a7-4a43-a360-4eecafd279fe =250x)
 - OAK-D kamera
 ![image](https://github.com/user-attachments/assets/8663f346-c2ca-404b-902a-4e5d169de870)
 - Avtomobilček na daljinsko vodenje
