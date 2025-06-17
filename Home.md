@@ -1,5 +1,7 @@
 Welcome to the SelfDriving_Project wiki!
 
+![image](https://github.com/user-attachments/assets/aa73c10c-0b76-406a-bc25-41fceeebdb1c)
+
 # Kazalo
 
 [Projektne specifikacije](https://github.com/maticVernikFERI/SelfDriving_Project/wiki/Projektne-specifikacije)
