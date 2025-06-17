@@ -1,1 +1,51 @@
-asd
+# 1. Avtonomna vožnja avtomobilčka
+Uporabnik želi zagnati algoritem avtonomne vožnje.
+## Koraki:
+Da se zažene algoritem za samovozeč avto je treba na Raspberryju odpreti 3 terminale, ter na vseh "sourcati" ROS 2, ter potem še naš ROS 2 "workspace":
+```sh
+source /opt/ros/jazzy/setup.bash
+cd ./project_ROS2_ws
+source install/setup.bash
+```
+Znotraj prvega terminala je treba najprej zagnati pigpiod server, ki omogoča natanečn izhod PWM signala, ter car_node:
+```sh
+sudo pigpiod
+ros2 run car_controls car_node
+```
+Znotraj drugega je treba zagnati node, ki pošilja zaznane stožce in njihove pozicije:
+```sh
+ros2 run cone_detection_publisher cone_publisher
+```
+Znotraj tretjega terminala je treba zagnati node ki iz zaznanih stožcev daje navodila avtku (node za avtonomno vožnjo):
+```sh
+ros2 run car_controls simple_driver
+```
+# 2. Mapiranje proge
+Uporabnik žili da se mu na računalniku med vožnjo avtomobila izrisujhe zemljevid proge.
+## Koraki:
+Terminala na Raspberry-ju je treba zagnati node, ki pošilja zaznane stožce in njihove pozicije:
+```sh
+ros2 run cone_detection_publisher cone_publisher
+```
+Na računalniku je treba...
+
+# 3. Vožnja avtomobilčka z uporabo računalnika
+Uporabnik želi z uporabo računalnika voziti avtomobilček.
+## Koraki:
+Znotraj terminala na Raspberry-ju je treba najprej zagnati pigpiod server, ki omogoča natanečn izhod PWM signala, ter car_node:
+```sh
+sudo pigpiod
+ros2 run car_controls car_node
+```
+Znotraj terminala na računalniku moramo zagnati:
+```sh
+ros2 run car_controls keyboard_control_node
+```
+
+# 4. Zajem slik med ročno vožnjo za povečanje učne množice
+Uporabnik želi da se shranjujejo slike med vožnjo avtomobilčka, da jih lahko doda v dataset za Yolo model.
+## Koraki:
+Znotraj terminala na računalniku moramo zagnati python skripto ```capture_2fps.py```, ki ni znotraj ROS 2 workspaca, ampak je shranjena znotraj mape DataCapture.
+```sh
+python3 capture_2fps.py
+```
