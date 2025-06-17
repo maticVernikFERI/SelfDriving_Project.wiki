@@ -27,23 +27,3 @@ Znotraj kloniranega projekta se je treba premakniti v mapo projekt_ROS2_ws in ta
 cd ./project_ROS2_ws
 colcon build
 ```
-## Zagon 
-Da se zažene algoritem za samovozeč avto je treba na Raspberryju odpreti 3 terminale, ter na vseh "sourcati" ROS 2, ter potem še naš ROS 2 "workspace":
-```sh
-source /opt/ros/jazzy/setup.bash
-cd ./project_ROS2_ws
-source install/setup.bash
-```
-Znotraj prvega terminala je treba najprej zagnati pigpiod server, ki omogoča natanečn izhod PWM signala, ter car_node:
-```sh
-sudo pigpiod
-ros2 run car_controls car_node
-```
-Znotraj drugega je treba zagnati node, ki pošilja zaznane stožce in njihove pozicije:
-```sh
-ros2 run cone_detection_publisher cone_publisher
-```
-Znotraj tretjega terminala je treba zagnati node ki iz zaznanih stožcev daje navodila avtku (node za avtonomno vožnjo):
-```sh
-ros2 run car_controls simple_driver
-```
