@@ -26,6 +26,7 @@ Algoritem preverja 3 stanja.
 1. Kamera ni zaznala niti enega stožca
 2. kamera zaznava le stožec/ce, ene barve (modre ali rumene)
 3. Kamera zaznava tako rumene kot modre stožce.
+
 V 1. primeru algoritem polje komando da se avtek ustavi, saj predvideva da je zapeljal izven proge, in več ne ve kje proga je, ali pa da je proge konec, v katerem primeru se mora tako ali tako ustaviti.
 V 2. primeru algoritem pošlje komando da avto pelje naprej z kolesi obrnjenimi na polno v levo ali desno smer odvisno od barve zaznanih stožcev.
 V 3. primeru algoritem daje komando da se avtek pelje naprej, in kolesa poskuša obrniti tako da bo avtek usmerjen čim direktneje proti srednji točki najbljižnjega para modrih in rumenih stožcev.
