@@ -14,6 +14,7 @@ Zaznave iz posamezne slike se pošiljajo potem na ROS 2 topic /cone_detections_3
 Meritev razdalje je za namene projekta dovolj natančna.
 
 Performanca Yolo modela:
+
 ![Screenshot 2025-06-18 163138](https://github.com/user-attachments/assets/e3ed15e8-2512-4f99-abd2-87e5f95e82fd)
 ![Screenshot 2025-06-18 165945](https://github.com/user-attachments/assets/9a6c18d1-acbe-48bd-a57d-658efe9137da)
 
