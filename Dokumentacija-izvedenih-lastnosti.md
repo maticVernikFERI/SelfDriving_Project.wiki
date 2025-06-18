@@ -4,15 +4,10 @@ Da lahko delujeta algoritem za avtonomno vožnjo, ter sprotno mapiranje.
 ## Implementacija
 Zaznava stožcev in njihove pozicije je implementirana z uporabo Yolo v8 modela natreniranega z našim datasetom za zaznavo stožcev modre, rumene in oranžne barve. Model teče na OAK-D stereo kameri, ki ima vgrajen VPU (vizual procesing unit), zaradi česa dobimo veliko boljšo performanco, kot da bi model tekel lokalno na Raspberry Pi 4. Zraven funkcije, da na kameri poganjamo Yolo model uporabljamo tudi funkcijo, ki nam daje 3D pozicijo posameznega pixla iz slike, iz česar potem dobimo 3D pozicijo zaznanih stožcev.
 Zaznave iz po
-![Screenshot 2025-06-18 165749](https://github.com/user-attachments/assets/19220b33-4684-4d44-893e-954cbe70c4d6)
-![Screenshot 2025-06-18 165749](https://github.com/user-attachments/assets/19220b33-4684-4d44-893e-954cbe70c4d6)
-![Screenshot 2025-06-18 165749](https://github.com/user-attachments/assets/19220b33-4684-4d44-893e-954cbe70c4d6)
-![Screenshot 2025-06-18 165410](https://github.com/user-attachments/assets/3a9cb150-bc22-4ea3-b004-48a9911ff44b)
-![Screenshot 2025-06-18 165410](https://github.com/user-attachments/assets/3a9cb150-bc22-4ea3-b004-48a9911ff44b)
 ![Screenshot 2025-06-18 165410](https://github.com/user-attachments/assets/3a9cb150-bc22-4ea3-b004-48a9911ff44b)
 ![Screenshot 2025-06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40)
-![Screenshot 2025-06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40)
-![Screenshot 2025-06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40)
+![Screenshot 2025-06-18 165749](https://github.com/user-attachments/assets/19220b33-4684-4d44-893e-954cbe70c4d6)
+
 samezne slike se pošiljajo potem na ROS 2 topic /cone_detections_3D, kamor se pošilja za vsak stožec njegova barva in 3D pozicija.
 
 # Avtonomna vožnja
