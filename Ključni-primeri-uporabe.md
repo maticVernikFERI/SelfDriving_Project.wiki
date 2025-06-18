@@ -1,7 +1,7 @@
 # 1. Zaznavanje stožcev v realnem času
 Uporabnik želi preveriti, kako sistem zaznava stožce ter spremljati podatke o zaznanih stožcih v realnem času.
 ## Koraki:
-Znotraj terminala na računalniku je treba zagnati node, ki zaznava stožce in jih objavlja na ROS 2 topic: ```ros2 run cone_detection_publisher cone_publisher```. Če želi uporabnik v živo spremljati objavljene podatke o zaznanih stožcih, lahko v drugem terminalu na računalniku zažene:``ros2 topic echo /cone_detections_3D```
+Znotraj terminala na računalniku je treba zagnati node, ki zaznava stožce in jih objavlja na ROS 2 topic: ```ros2 run cone_detection_publisher cone_publisher```. Če želi uporabnik v živo spremljati objavljene podatke o zaznanih stožcih, lahko v drugem terminalu na računalniku zažene:```ros2 topic echo /cone_detections_3D```
 # 2. Avtonomna vožnja avtomobilčka
 Uporabnik želi zagnati algoritem avtonomne vožnje.
 ## Koraki:
