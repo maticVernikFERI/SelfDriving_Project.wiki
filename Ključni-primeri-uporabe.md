@@ -36,9 +36,9 @@ Avtomobilček se začne samostojno premikati po progi, pri čemer uporablja poda
 Uporabnik žili da se mu na računalniku med vožnjo avtomobila izrisujhe zemljevid proge.
 ## Koraki:
 Na Raspberry Pi je treba odpreti terminal, "sourcati" ROS 2 okolje in zagnati node, ki objavlja zaznane stožce:
-ros2 run cone_detection_publisher cone_publisher
+```ros2 run cone_detection_publisher cone_publisher```
 
-Na računalniku je treba prav tako "sourcati" ROS 2 okolje in workspace, ter zagnati SLAM node, ki iz zaznanih stožcev sproti gradi 2D mapo in izračunava približno lokacijo avtomobilčka: ros2 run cone_slam slam_node. Alternativno pa se SLAM lahko zažene tudi neposredno kot Python skripta: python3 src/cone_slam/slam_node.py.
+Na računalniku je treba prav tako "sourcati" ROS 2 okolje in workspace, ter zagnati SLAM node, ki iz zaznanih stožcev sproti gradi 2D mapo in izračunava približno lokacijo avtomobilčka: ```ros2 run cone_slam slam_node```. Alternativno pa se SLAM lahko zažene tudi neposredno kot Python skripta: ```python3 src/cone_slam/slam_node.py```.
 
 ## Rezultat:
 Na zaslonu računalnika se sproti izrisuje 2D zemljevid stožcev, ki prikazuje trenutno zaznano okolje in omogoča lokalizacijo avtomobilčka.
