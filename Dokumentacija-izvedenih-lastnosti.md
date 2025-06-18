@@ -1,8 +1,8 @@
 # Zaznava stožcev in njihove lokacije
 ## Namen
-Da lahko delueta algoritem za avtonomno vožnjo, ter sprotno mapiranje
+Da lahko delujeta algoritem za avtonomno vožnjo, ter sprotno mapiranje.
 ## Implementacija
-Zaznava stožcev in njihove pozicije je implementirana z uporabo Yolo v8 modela natreniranega z našim datasetom za zaznavo stožcev modre, rumene in oranžne barve. Model teče na OAK-D stereo kameri, ki ima vgrajen VPU (vizual procesing unit), zaradi česa dobimo veliko boljšo performanco, kod da bi model tekel lokalno na Raspberry Pi 4. Zraven funkcije, da na kameri poganjamo Yolo model uporabljamo tudi funkcijo, ki nam daje 3D pozicijo posameznega pixla iz slike, iz česar potem dobimo 3D pozicijo zaznanih stožcev.
+Zaznava stožcev in njihove pozicije je implementirana z uporabo Yolo v8 modela natreniranega z našim datasetom za zaznavo stožcev modre, rumene in oranžne barve. Model teče na OAK-D stereo kameri, ki ima vgrajen VPU (vizual procesing unit), zaradi česa dobimo veliko boljšo performanco, kot da bi model tekel lokalno na Raspberry Pi 4. Zraven funkcije, da na kameri poganjamo Yolo model uporabljamo tudi funkcijo, ki nam daje 3D pozicijo posameznega pixla iz slike, iz česar potem dobimo 3D pozicijo zaznanih stožcev.
 Zaznave iz posamezne slike se pošiljajo potem na ROS 2 topic /cone_detections_3D, kamor se pošilja za vsak stožec njegova barva in 3D pozicija.
 
 # Avtonomna vožnja
@@ -24,3 +24,9 @@ Da lahko uporabnik pelje avtek kakor ga on želi, brez da bi moral fizično prev
 Na računalniku teče ROS2 node, ki v isti tipic kot node za avtonomno vožnjo pošilja komande glede na pritisnjene tipke na tipkovnici. Komande se pošiljajo glede na WSAD tipke, tako da se uporabnik počuti kot da bi igral arkadno dirkalno igro.
 
 # SLAM
+## Namen
+Da lahko avtomobilček hkrati gradi zemljevid okolice in s pomočjo stožcev ugotavlja svojo trenutno pozicijo.
+## Implementacija
+Implementiran je 2D SLAM sistem, ki za vhod prejme podatke o zaznanih stožcih (barva in 3D pozicija) preko ROS2 topica /cone_detections_3D. Barvni stožci se pretvorijo iz kamerinega koordinatnega sistema v koordinatni sistem sveta. SLAM sistem uporablja knjižnico GTSAM za izgradnjo grafa, kjer so robovi med posameznimi zaznavami in pozicijami avtomobilčka.
+
+Na vsakih 0.5 sekunde sistem določi novo pozicijo avtomobilčka, tako da poišče najbližji par modrega in rumenega stožca ter izračuna njuno sredino. Z uporabo tega sistema se sproti gradi karta okolja in vizualizira v živo na računalniku.
