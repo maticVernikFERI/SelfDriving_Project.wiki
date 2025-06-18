@@ -3,15 +3,16 @@
 Da lahko delujeta algoritem za avtonomno vožnjo, ter sprotno mapiranje.
 ## Implementacija
 Zaznava stožcev in njihove pozicije je implementirana z uporabo Yolo v8 modela natreniranega z našim datasetom za zaznavo stožcev modre, rumene in oranžne barve. Model teče na OAK-D stereo kameri, ki ima vgrajen VPU (vizual procesing unit), zaradi česa dobimo veliko boljšo performanco, kot da bi model tekel lokalno na Raspberry Pi 4. Zraven funkcije, da na kameri poganjamo Yolo model uporabljamo tudi funkcijo, ki nam daje 3D pozicijo posameznega pixla iz slike, iz česar potem dobimo 3D pozicijo zaznanih stožcev.
-Zaznave iz po
-![Screenshot 2025-06-18 165410](https://github.com/user-attachments/assets/3a9cb150-bc22-4ea3-b004-48a9911ff44b)
-![PXL_20250618_145544781 MP](https://github.com/user-attachments/assets/e0bc71e1-a66a-4699-a4ff-4159d0c4e8b7)
-![Screenshot 2025-06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40)
-![PXL_20250618_145659119 MP](https://github.com/user-attachments/assets/f2e81dbe-9285-4786-b2d2-4670b24ec3fe)
-![Screenshot 2025-06-18 165749](https://github.com/user-attachments/assets/19220b33-4684-4d44-893e-954cbe70c4d6)
-![PXL_20250618_145804355 MP](https://github.com/user-attachments/assets/dedaef66-dd4a-455a-b0db-c2d21979d580)
+Zaznave iz posamezne slike se pošiljajo potem na ROS 2 topic /cone_detections_3D, kamor se pošilja za vsak stožec njegova barva in 3D pozicija.
 
-samezne slike se pošiljajo potem na ROS 2 topic /cone_detections_3D, kamor se pošilja za vsak stožec njegova barva in 3D pozicija.
+## Test natančnosti razdalje in performance Yolo modela na kameri
+![Screenshot 2025-06-18 165410](https://github.com/user-attachments/assets/3a9cb150-bc22-4ea3-b004-48a9911ff44b) ![PXL_20250618_145544781 MP](https://github.com/user-attachments/assets/e0bc71e1-a66a-4699-a4ff-4159d0c4e8b7)
+
+![Screenshot 2025-06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40) ![PXL_20250618_145659119 MP](https://github.com/user-attachments/assets/f2e81dbe-9285-4786-b2d2-4670b24ec3fe)
+
+![Screenshot 2025-06-18 165749](https://github.com/user-attachments/assets/19220b33-4684-4d44-893e-954cbe70c4d6) ![PXL_20250618_145804355 MP](https://github.com/user-attachments/assets/dedaef66-dd4a-455a-b0db-c2d21979d580)
+
+
 
 # Avtonomna vožnja
 ## Namen
