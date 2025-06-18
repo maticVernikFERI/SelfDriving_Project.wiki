@@ -6,6 +6,7 @@ Zaznava stožcev in njihove pozicije je implementirana z uporabo Yolo v8 modela 
 Zaznave iz posamezne slike se pošiljajo potem na ROS 2 topic /cone_detections_3D, kamor se pošilja za vsak stožec njegova barva in 3D pozicija.
 
 ## Test natančnosti razdalje in performance Yolo modela na kameri
+Natančnost meritev razdalje:
 ![Screenshot 2025-06-18 165410](https://github.com/user-attachments/assets/3a9cb150-bc22-4ea3-b004-48a9911ff44b) ![PXL_20250618_145544781 MP](https://github.com/user-attachments/assets/e0bc71e1-a66a-4699-a4ff-4159d0c4e8b7)
 
 ![Screenshot 2025-06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40) ![PXL_20250618_145659119 MP](https://github.com/user-attachments/assets/f2e81dbe-9285-4786-b2d2-4670b24ec3fe)
