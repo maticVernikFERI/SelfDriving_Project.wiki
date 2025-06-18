@@ -7,9 +7,8 @@ Zaznave iz po
 ![Screenshot 2025-06-18 1654
 ![PXL_20250618_145544781 MP](https://github.com/user-attachments/assets/e0bc71e1-a66a-4699-a4ff-4159d0c4e8b7)
 10](https://github.com/user-attachments/assets/3a9cb150-bc22-4ea3-b004-48a9911ff44b)
-![Screenshot 2025
+![Screenshot 2025-06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40)
 ![PXL_20250618_145659119 MP](https://github.com/user-attachments/assets/f2e81dbe-9285-4786-b2d2-4670b24ec3fe)
--06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40)
 ![Screenshot 2025-06-18 165749](https://github.com/user-attachments/assets/19220b33-4684-4d44-893e-954cbe70c4d6)
 ![PXL_20250618_145804355 MP](https://github.com/user-attachments/assets/dedaef66-dd4a-455a-b0db-c2d21979d580)
 
