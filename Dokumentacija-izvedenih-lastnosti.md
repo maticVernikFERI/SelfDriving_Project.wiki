@@ -11,7 +11,9 @@ Zaznave iz posamezne slike se pošiljajo potem na ROS 2 topic /cone_detections_3
 ![Screenshot 2025-06-18 165629](https://github.com/user-attachments/assets/e44b3d06-0cd5-4491-9262-8242b62fdf40) ![PXL_20250618_145659119 MP](https://github.com/user-attachments/assets/f2e81dbe-9285-4786-b2d2-4670b24ec3fe)
 
 ![Screenshot 2025-06-18 165749](https://github.com/user-attachments/assets/19220b33-4684-4d44-893e-954cbe70c4d6) ![PXL_20250618_145804355 MP](https://github.com/user-attachments/assets/dedaef66-dd4a-455a-b0db-c2d21979d580)
+Meritev razdalje je za namene projekta dovolj natančna.
 
+Performanca Yolo modela:
 ![Screenshot 2025-06-18 163138](https://github.com/user-attachments/assets/e3ed15e8-2512-4f99-abd2-87e5f95e82fd)
 ![Screenshot 2025-06-18 165945](https://github.com/user-attachments/assets/9a6c18d1-acbe-48bd-a57d-658efe9137da)
 
