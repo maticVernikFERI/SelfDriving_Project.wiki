@@ -1,4 +1,8 @@
-# 1. Avtonomna vožnja avtomobilčka
+# 1. Zaznavanje stožcev v realnem času
+Uporabnik želi preveriti, kako sistem zaznava stožce ter spremljati podatke o zaznanih stožcih v realnem času.
+## Koraki:
+Znotraj terminala na računalniku je treba zagnati node, ki zaznava stožce in jih objavlja na ROS 2 topic: ```ros2 run cone_detection_publisher cone_publisher```. Če želi uporabnik v živo spremljati objavljene podatke o zaznanih stožcih, lahko v drugem terminalu na računalniku zažene:``ros2 topic echo /cone_detections_3D```
+# 2. Avtonomna vožnja avtomobilčka
 Uporabnik želi zagnati algoritem avtonomne vožnje.
 ## Koraki:
 Da se zažene algoritem za samovozeč avto je treba na Raspberryju odpreti 3 terminale, ter na vseh "sourcati" ROS 2, ter potem še naš ROS 2 "workspace":
@@ -20,7 +24,7 @@ Znotraj tretjega terminala je treba zagnati node ki iz zaznanih stožcev daje na
 ```sh
 ros2 run car_controls simple_driver
 ```
-# 2. Mapiranje proge
+# 3. Mapiranje proge
 Uporabnik žili da se mu na računalniku med vožnjo avtomobila izrisujhe zemljevid proge.
 ## Koraki:
 Terminala na Raspberry-ju je treba zagnati node, ki pošilja zaznane stožce in njihove pozicije:
@@ -29,7 +33,7 @@ ros2 run cone_detection_publisher cone_publisher
 ```
 Na računalniku je treba...
 
-# 3. Vožnja avtomobilčka z uporabo računalnika
+# 4. Vožnja avtomobilčka z uporabo računalnika
 Uporabnik želi z uporabo računalnika voziti avtomobilček.
 ## Koraki:
 Znotraj terminala na Raspberry-ju je treba najprej zagnati pigpiod server, ki omogoča natanečn izhod PWM signala, ter car_node:
@@ -42,7 +46,7 @@ Znotraj terminala na računalniku moramo zagnati:
 ros2 run car_controls keyboard_control_node
 ```
 
-# 4. Zajem slik med ročno vožnjo za povečanje učne množice
+# 5. Zajem slik med ročno vožnjo za povečanje učne množice
 Uporabnik želi da se shranjujejo slike med vožnjo avtomobilčka, da jih lahko doda v dataset za Yolo model.
 ## Koraki:
 Znotraj terminala na računalniku moramo zagnati python skripto ```capture_2fps.py```, ki ni znotraj ROS 2 workspaca, ampak je shranjena znotraj mape DataCapture.
