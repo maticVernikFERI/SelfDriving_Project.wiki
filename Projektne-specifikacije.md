@@ -23,7 +23,7 @@ Kumunikacija z strojno opremo avtka poteka z PWM signalom iz Raspberry Pi račun
 - algoritem za vožnjo avtomobila:
     implementirali smo enostaven algoritem, ki poišče najbljižji moder in rumen stožec ter glede na nijudva nastavi pozicijo sprednih koles, da bi avtek ovinkal proti srednji točki med njima 
 - sprotno dopoljevanje zemljevida okolja in lokaliczacije na zemljevidu:
-    glede na podatke ki se pošiljajo iz kamere smo implementirali GDSM SLAM algoritem, ki sproti izrisuje zemljevid stožcev v 2D prostoru
+    glede na podatke ki se pošiljajo iz kamere smo implementirali SLAM algoritem z uporabo GTSAM knjižnice, ki sproti izrisuje zemljevid stožcev v 2D prostoru.
 
 # Funkcionalne zahteve
 ## Ključne funkcionalnosti
