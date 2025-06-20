@@ -18,8 +18,8 @@ Meritev razdalje je za namene projekta dovolj natančna. Glede na naše meritve 
 Performanca Yolo modela (velikost testne množice 50 slik):
 
 ![Screenshot 2025-06-18 163138](https://github.com/user-attachments/assets/e3ed15e8-2512-4f99-abd2-87e5f95e82fd)
-![Screenshot 2025-06-18 165945](https://github.com/user-attachments/assets/9a6c18d1-acbe-48bd-a57d-658efe9137da)
 ![PR_curve](https://github.com/user-attachments/assets/77286e9c-a4af-486f-bf8d-0ca421d82586)
+![Screenshot 2025-06-18 165945](https://github.com/user-attachments/assets/9a6c18d1-acbe-48bd-a57d-658efe9137da)
 
 # Avtonomna vožnja
 ## Namen
